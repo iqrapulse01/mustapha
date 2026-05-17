@@ -1,0 +1,12 @@
+# Site optimisé pour le Québec, Canada
+# Language: fr-CA
+# Region: Lévis, QC, Canada
+
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /admin/
+Disallow: /devenir-partenaire
+Crawl-delay: 1
+
+Sitemap: https://couvreur-levis.com/sitemap.xml
